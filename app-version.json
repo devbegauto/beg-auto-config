@@ -1,5 +1,5 @@
 {
-  "app_store": { "min_build": 80, "recommended_build": 80 },
-  "google_play": { "min_build": 80, "recommended_build": 80 },
-  "app_gallery": { "min_build": 80, "recommended_build": 80 }
+  "app_store": { "min_version": "0.8.12" },
+  "google_play": { "min_version": "0.8.12" },
+  "app_gallery": { "min_version": "0.8.12" }
 }
