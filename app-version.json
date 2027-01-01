@@ -1,5 +1,5 @@
 {
   "app_store": { "min_version": "0.8.12" },
-  "google_play": { "min_version": "0.8.11" },
+  "google_play": { "min_version": "0.8.12" },
   "app_gallery": { "min_version": "0.8.12" }
 }
